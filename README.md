@@ -1,7 +1,5 @@
 # Retail product revenue analysis: 2023 vs 2024
 
-*Reference example for a course assignment, prepared with the help of an AI assistant. The AI-use text shows how a student would fill in that part.*
-
 ## Business Question
 
 Total revenue barely moved between 2023 and 2024. Which product categories grew, which declined, and did the change come from the number of orders or from their value?
